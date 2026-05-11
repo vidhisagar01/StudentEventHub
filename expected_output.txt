@@ -1,0 +1,28 @@
+=======================================================
+       STUDENT EVENT HUB — EVENTS SUMMARY REPORT
+=======================================================
+
+Total events loaded : 10
+Total seats available: 1850
+
+── Upcoming Events (sorted by date) ──
+  2025-08-10  Freshers Welcome Party           Central Lawn
+  2025-08-15  Tech Fest 2025                   Main Auditorium
+  2025-08-22  Cultural Night                   Open Air Theatre
+  2025-09-05  Annual Sports Meet               Sports Complex
+  2025-09-12  AI & ML Bootcamp                 Computer Lab 3
+  2025-09-20  Inter-College Quiz               Seminar Hall A
+  2025-09-28  Blood Donation Drive             Health Centre
+  2025-10-03  Robotics Challenge               Engineering Block
+  2025-10-10  Photography Walk                 Campus Grounds
+  2025-10-18  Career Fair 2025                 Convention Centre
+
+── Events by Category ──
+  Academic        1 event(s)   80 seats
+  Cultural        3 event(s)   850 seats
+  Social          1 event(s)   150 seats
+  Sports          1 event(s)   200 seats
+  Technical       2 event(s)   180 seats
+  Workshop        2 event(s)   390 seats
+
+=======================================================

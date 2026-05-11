@@ -1,0 +1,38 @@
+POSTER BRIEF — AI-Generated Event Poster (Task B3)
+===================================================
+
+Use this brief as the starting point for your AI image generation prompt.
+You may adapt or expand it — document your final prompt in prompt_log.md.
+
+---
+
+EVENT DETAILS
+  Name:     Tech Fest 2025
+  Date:     15 August 2025 (Independence Day)
+  Venue:    Main Auditorium, LJ University
+  Category: Technical — Inter-College Coding Competition
+  Seats:    120 participants
+  Prize:    ₹50,000 in prizes
+
+MANDATORY ELEMENTS (the poster MUST include all of these)
+  ✓ Event name: "Tech Fest 2025"
+  ✓ Date: 15 August 2025
+  ✓ Venue: Main Auditorium, LJ University, Ahmedabad
+  ✓ Call-to-action text: "Register Now at ljuni.edu.in/techfest"
+
+SUGGESTED VISUAL STYLE
+  - Dark background (navy / deep purple)
+  - Circuit-board or code-themed design elements
+  - Bold, modern typography
+  - Orange/gold accent colour
+  - Include the LJ University name or logo area
+
+SUGGESTED PROMPT FOR CANVA / DALL-E / MICROSOFT DESIGNER
+  "Design a college tech event poster for 'Tech Fest 2025' at LJ University Ahmedabad.
+   Date: 15 August 2025. Venue: Main Auditorium. Dark navy background with circuit board
+   patterns, orange and gold accents, bold futuristic typography. Include call-to-action:
+   'Register Now at ljuni.edu.in/techfest'. Professional, modern, energetic style."
+
+OUTPUT
+  Save final poster as: event_poster.png
+  Minimum dimensions: 800 × 1100 px (portrait A4 ratio)

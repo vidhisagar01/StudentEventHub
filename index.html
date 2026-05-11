@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Student Event Hub — L J University Student Council event management portal" />
+  <title>Student Event Hub — L J University</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-icon" aria-hidden="true">◈</span>
+        <h1 class="site-title">Student Event Hub</h1>
+        <p class="site-tagline">L J University · Student Council</p>
+      </div>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="#events" class="nav-link">Events</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ① Featured Events -->
+    <section id="events" class="section-events">
+      <header class="section-header">
+        <h2 class="section-title">Featured Events</h2>
+        <p class="section-subtitle">Don't miss what's happening on campus this season.</p>
+      </header>
+
+      <div class="events-grid">
+
+        <article class="event-card">
+          <figure class="event-figure">
+            <img src="https://placehold.co/400x200/1a1a2e/e8d5b7?text=Tech+Fest+2025" alt="Students presenting at Tech Fest 2025 coding competition" />
+            <figcaption>Tech Fest 2025 — Annual Coding Competition</figcaption>
+          </figure>
+          <div class="event-body">
+            <span class="event-tag">Technical</span>
+            <h3 class="event-name">Tech Fest 2025</h3>
+            <ul class="event-meta">
+              <li><time datetime="2025-08-15">15 August 2025</time></li>
+              <li>Main Auditorium</li>
+              <li>120 seats available</li>
+            </ul>
+            <p class="event-desc">Showcase your coding skills in this inter-college hackathon. Teams of 2–4. Prizes worth ₹50,000.</p>
+            <a href="#contact" class="btn-register">Register Now</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <figure class="event-figure">
+            <img src="https://placehold.co/400x200/1a1a2e/e8d5b7?text=Cultural+Night" alt="Stage lights set for Cultural Night performing arts event" />
+            <figcaption>Cultural Night — Annual Performing Arts Showcase</figcaption>
+          </figure>
+          <div class="event-body">
+            <span class="event-tag">Cultural</span>
+            <h3 class="event-name">Cultural Night</h3>
+            <ul class="event-meta">
+              <li><time datetime="2025-08-22">22 August 2025</time></li>
+              <li>Open Air Theatre</li>
+              <li>300 seats available</li>
+            </ul>
+            <p class="event-desc">Dance, music, drama, and more. A celebration of student talent from every department.</p>
+            <a href="#contact" class="btn-register">Register Now</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <figure class="event-figure">
+            <img src="https://placehold.co/400x200/1a1a2e/e8d5b7?text=Sports+Meet" alt="Athletes warming up at the Annual Sports Meet" />
+            <figcaption>Annual Sports Meet — Track &amp; Field Championships</figcaption>
+          </figure>
+          <div class="event-body">
+            <span class="event-tag">Sports</span>
+            <h3 class="event-name">Annual Sports Meet</h3>
+            <ul class="event-meta">
+              <li><time datetime="2025-09-05">5 September 2025</time></li>
+              <li>Sports Complex</li>
+              <li>200 seats available</li>
+            </ul>
+            <p class="event-desc">Track &amp; field events, team sports, and the coveted Best Athlete trophy. Open to all departments.</p>
+            <a href="#contact" class="btn-register">Register Now</a>
+          </div>
+        </article>
+
+        <article class="event-card">
+          <figure class="event-figure">
+            <img src="https://placehold.co/400x200/1a1a2e/e8d5b7?text=Workshop+AI" alt="Students attending AI and Machine Learning workshop" />
+            <figcaption>AI Workshop — Hands-on Machine Learning Bootcamp</figcaption>
+          </figure>
+          <div class="event-body">
+            <span class="event-tag">Workshop</span>
+            <h3 class="event-name">AI &amp; ML Bootcamp</h3>
+            <ul class="event-meta">
+              <li><time datetime="2025-09-12">12 September 2025</time></li>
+              <li>Computer Lab 3</li>
+              <li>40 seats available</li>
+            </ul>
+            <p class="event-desc">Hands-on introduction to machine learning using Python. Laptops required. Certificate provided.</p>
+            <a href="#contact" class="btn-register">Register Now</a>
+          </div>
+        </article>
+
+      </div><!-- /.events-grid -->
+    </section>
+
+    <!-- ② Browse by Category -->
+    <section id="categories" class="section-categories">
+      <header class="section-header">
+        <h2 class="section-title">Browse by Category</h2>
+        <p class="section-subtitle">Find events that match your interests.</p>
+      </header>
+
+      <div class="categories-grid">
+        <article class="category-card cat-technical">
+          <span class="cat-icon" aria-hidden="true">⌨</span>
+          <h3>Technical</h3>
+          <p>Hackathons, coding contests, robotics, and science exhibitions.</p>
+        </article>
+        <article class="category-card cat-cultural">
+          <span class="cat-icon" aria-hidden="true">🎭</span>
+          <h3>Cultural</h3>
+          <p>Music, dance, drama, art festivals, and literary events.</p>
+        </article>
+        <article class="category-card cat-sports">
+          <span class="cat-icon" aria-hidden="true">🏆</span>
+          <h3>Sports</h3>
+          <p>Track &amp; field, team sports, yoga, and fitness challenges.</p>
+        </article>
+        <article class="category-card cat-workshop">
+          <span class="cat-icon" aria-hidden="true">📐</span>
+          <h3>Workshops</h3>
+          <p>Skill-building bootcamps, industry talks, and certification sessions.</p>
+        </article>
+        <article class="category-card cat-social">
+          <span class="cat-icon" aria-hidden="true">🤝</span>
+          <h3>Social</h3>
+          <p>Community drives, fundraisers, cultural exchange programmes.</p>
+        </article>
+        <article class="category-card cat-academic">
+          <span class="cat-icon" aria-hidden="true">📚</span>
+          <h3>Academic</h3>
+          <p>Quiz bowls, paper presentations, seminar series, and debates.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ③ Contact the Council -->
+    <section id="contact" class="section-contact">
+      <header class="section-header">
+        <h2 class="section-title">Contact the Council</h2>
+        <p class="section-subtitle">Have a question or want to suggest an event? Reach out.</p>
+      </header>
+
+      <div class="contact-layout">
+        <address class="contact-info">
+          <p><strong>Student Council Office</strong></p>
+          <p>Room 204, Admin Block<br />L J University, S.G. Highway<br />Ahmedabad — 382 210</p>
+          <p>Email: <a href="mailto:council@ljuni.edu.in">council@ljuni.edu.in</a></p>
+          <p>Phone: <a href="tel:+917926302000">+91 79 2630 2000</a></p>
+          <p>Office Hours: Mon – Fri · 10 AM – 5 PM</p>
+        </address>
+
+        <div class="contact-form-wrapper">
+          <p class="form-note">Fill the form below and we'll get back within 2 working days.</p>
+          <div class="contact-form" role="form" aria-label="Contact form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Full name" />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="student@ljuni.edu.in" />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Your question or suggestion…"></textarea>
+            </div>
+            <button type="button" class="btn-submit">Send Message</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2025 L J University Student Council · Student Event Hub</p>
+    <p>Built with ♥ for campus life</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
